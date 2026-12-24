@@ -1,0 +1,504 @@
+--- New Submission 2026-03-22 06:14:06 ---
+Hall ID: 34
+FILES array: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => OIP.jpg
+                    [1] => OIP (1).jpg
+                    [2] => OIP (2).jpg
+                    [3] => OIP (4).jpg
+                    [4] => OIP (3).jpg
+                )
+
+            [full_path] => Array
+                (
+                    [0] => OIP.jpg
+                    [1] => OIP (1).jpg
+                    [2] => OIP (2).jpg
+                    [3] => OIP (4).jpg
+                    [4] => OIP (3).jpg
+                )
+
+            [type] => Array
+                (
+                    [0] => image/jpeg
+                    [1] => image/jpeg
+                    [2] => image/jpeg
+                    [3] => image/jpeg
+                    [4] => image/jpeg
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\phpFA63.tmp
+                    [1] => C:\xampp\tmp\phpFA64.tmp
+                    [2] => C:\xampp\tmp\phpFA65.tmp
+                    [3] => C:\xampp\tmp\phpFA66.tmp
+                    [4] => C:\xampp\tmp\phpFA67.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                    [4] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 16252
+                    [1] => 12427
+                    [2] => 11914
+                    [3] => 15788
+                    [4] => 8852
+                )
+
+        )
+
+)
+
+Processing file index 0: OIP.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774156446_0_OIP.jpg
+  File moved successfully.
+  DB Insert Success. ID: 59
+Processing file index 1: OIP (1).jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774156446_1_OIP (1).jpg
+  File moved successfully.
+  DB Insert Success. ID: 60
+Processing file index 2: OIP (2).jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774156446_2_OIP (2).jpg
+  File moved successfully.
+  DB Insert Success. ID: 61
+Processing file index 3: OIP (4).jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774156446_3_OIP (4).jpg
+  File moved successfully.
+  DB Insert Success. ID: 62
+Processing file index 4: OIP (3).jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774156446_4_OIP (3).jpg
+  File moved successfully.
+  DB Insert Success. ID: 63
+--- New Submission 2026-03-22 06:33:05 ---
+Hall ID: 35
+FILES array: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 92b0cc69.avif
+                    [1] => Proj_132324479386497400.jpg
+                    [2] => the-gateway-hotel-the-gateway-hotel-5.jpg
+                    [3] => 05052887e394d05f_423c939e280fba537fffef5a8c1d0eb6.jpg
+                    [4] => TGHAN-tajnashik-11.jpg
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 92b0cc69.avif
+                    [1] => Proj_132324479386497400.jpg
+                    [2] => the-gateway-hotel-the-gateway-hotel-5.jpg
+                    [3] => 05052887e394d05f_423c939e280fba537fffef5a8c1d0eb6.jpg
+                    [4] => TGHAN-tajnashik-11.jpg
+                )
+
+            [type] => Array
+                (
+                    [0] => image/avif
+                    [1] => image/jpeg
+                    [2] => image/jpeg
+                    [3] => image/jpeg
+                    [4] => image/jpeg
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\php4096.tmp
+                    [1] => C:\xampp\tmp\php40A7.tmp
+                    [2] => C:\xampp\tmp\php4C9E.tmp
+                    [3] => C:\xampp\tmp\php5039.tmp
+                    [4] => C:\xampp\tmp\php5897.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                    [4] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 18861
+                    [1] => 367324
+                    [2] => 95427
+                    [3] => 206583
+                    [4] => 144272
+                )
+
+        )
+
+)
+
+Processing file index 0: 92b0cc69.avif
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774157585_0_92b0cc69.avif
+  File moved successfully.
+  DB Insert Success. ID: 64
+Processing file index 1: Proj_132324479386497400.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774157585_1_Proj_132324479386497400.jpg
+  File moved successfully.
+  DB Insert Success. ID: 65
+Processing file index 2: the-gateway-hotel-the-gateway-hotel-5.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774157585_2_the-gateway-hotel-the-gateway-hotel-5.jpg
+  File moved successfully.
+  DB Insert Success. ID: 66
+Processing file index 3: 05052887e394d05f_423c939e280fba537fffef5a8c1d0eb6.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774157585_3_05052887e394d05f_423c939e280fba537fffef5a8c1d0eb6.jpg
+  File moved successfully.
+  DB Insert Success. ID: 67
+Processing file index 4: TGHAN-tajnashik-11.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774157585_4_TGHAN-tajnashik-11.jpg
+  File moved successfully.
+  DB Insert Success. ID: 68
+--- New Submission 2026-03-22 06:48:51 ---
+Hall ID: 36
+FILES array: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => 2a855358856b976a846043db6edb9108.jpg
+                    [1] => 1445334125_02_IMG_5898_w.avif
+                    [2] => expedia_group-646869-174479032-024696.jpg
+                    [3] => 1subvenue1.jpg
+                    [4] => 55836270_z.webp
+                )
+
+            [full_path] => Array
+                (
+                    [0] => 2a855358856b976a846043db6edb9108.jpg
+                    [1] => 1445334125_02_IMG_5898_w.avif
+                    [2] => expedia_group-646869-174479032-024696.jpg
+                    [3] => 1subvenue1.jpg
+                    [4] => 55836270_z.webp
+                )
+
+            [type] => Array
+                (
+                    [0] => image/jpeg
+                    [1] => image/avif
+                    [2] => image/jpeg
+                    [3] => image/jpeg
+                    [4] => image/webp
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\phpC9DC.tmp
+                    [1] => C:\xampp\tmp\phpCB73.tmp
+                    [2] => C:\xampp\tmp\phpCB74.tmp
+                    [3] => C:\xampp\tmp\phpCB94.tmp
+                    [4] => C:\xampp\tmp\phpCC41.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                    [4] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 77000
+                    [1] => 24357
+                    [2] => 19903
+                    [3] => 33773
+                    [4] => 88018
+                )
+
+        )
+
+)
+
+Processing file index 0: 2a855358856b976a846043db6edb9108.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774158531_0_2a855358856b976a846043db6edb9108.jpg
+  File moved successfully.
+  DB Insert Success. ID: 69
+Processing file index 1: 1445334125_02_IMG_5898_w.avif
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774158531_1_1445334125_02_IMG_5898_w.avif
+  File moved successfully.
+  DB Insert Success. ID: 70
+Processing file index 2: expedia_group-646869-174479032-024696.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774158531_2_expedia_group-646869-174479032-024696.jpg
+  File moved successfully.
+  DB Insert Success. ID: 71
+Processing file index 3: 1subvenue1.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774158531_3_1subvenue1.jpg
+  File moved successfully.
+  DB Insert Success. ID: 72
+Processing file index 4: 55836270_z.webp
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774158531_4_55836270_z.webp
+  File moved successfully.
+  DB Insert Success. ID: 73
+--- New Submission 2026-03-22 07:01:06 ---
+Hall ID: 37
+FILES array: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => hotel-express-inn.jpg
+                    [1] => Radisson-Blu-Hotel-Spa-Nashik-2.webp
+                    [2] => 16256-126780-f78510007_3xl.jpg
+                    [3] => OIP.jpg
+                    [4] => 16256-126780-f78510005_3xl.jpg
+                )
+
+            [full_path] => Array
+                (
+                    [0] => hotel-express-inn.jpg
+                    [1] => Radisson-Blu-Hotel-Spa-Nashik-2.webp
+                    [2] => 16256-126780-f78510007_3xl.jpg
+                    [3] => OIP.jpg
+                    [4] => 16256-126780-f78510005_3xl.jpg
+                )
+
+            [type] => Array
+                (
+                    [0] => image/jpeg
+                    [1] => image/webp
+                    [2] => image/jpeg
+                    [3] => image/jpeg
+                    [4] => image/jpeg
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\phpFC46.tmp
+                    [1] => C:\xampp\tmp\phpFC76.tmp
+                    [2] => C:\xampp\tmp\phpFE4B.tmp
+                    [3] => C:\xampp\tmp\php4B5.tmp
+                    [4] => C:\xampp\tmp\php4B6.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                    [4] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 56854
+                    [1] => 143628
+                    [2] => 464846
+                    [3] => 19139
+                    [4] => 93388
+                )
+
+        )
+
+)
+
+Processing file index 0: hotel-express-inn.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774159266_0_hotel-express-inn.jpg
+  File moved successfully.
+  DB Insert Success. ID: 74
+Processing file index 1: Radisson-Blu-Hotel-Spa-Nashik-2.webp
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774159266_1_Radisson-Blu-Hotel-Spa-Nashik-2.webp
+  File moved successfully.
+  DB Insert Success. ID: 75
+Processing file index 2: 16256-126780-f78510007_3xl.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774159266_2_16256-126780-f78510007_3xl.jpg
+  File moved successfully.
+  DB Insert Success. ID: 76
+Processing file index 3: OIP.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774159266_3_OIP.jpg
+  File moved successfully.
+  DB Insert Success. ID: 77
+Processing file index 4: 16256-126780-f78510005_3xl.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774159266_4_16256-126780-f78510005_3xl.jpg
+  File moved successfully.
+  DB Insert Success. ID: 78
+--- New Submission 2026-03-22 07:16:07 ---
+Hall ID: 38
+FILES array: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => hotel-royal-heritage-outer.jpg
+                    [1] => Royal-Heritage-Srinagar-18.webp
+                    [2] => centre-square-ready-to.jpg
+                    [3] => reception.webp
+                    [4] => 1508569858_595x400.png
+                )
+
+            [full_path] => Array
+                (
+                    [0] => hotel-royal-heritage-outer.jpg
+                    [1] => Royal-Heritage-Srinagar-18.webp
+                    [2] => centre-square-ready-to.jpg
+                    [3] => reception.webp
+                    [4] => 1508569858_595x400.png
+                )
+
+            [type] => Array
+                (
+                    [0] => image/jpeg
+                    [1] => image/webp
+                    [2] => image/jpeg
+                    [3] => image/webp
+                    [4] => image/png
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\phpB1D0.tmp
+                    [1] => C:\xampp\tmp\phpB413.tmp
+                    [2] => C:\xampp\tmp\phpBBD5.tmp
+                    [3] => C:\xampp\tmp\phpBCD0.tmp
+                    [4] => C:\xampp\tmp\phpBF42.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                    [4] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 202112
+                    [1] => 956400
+                    [2] => 126050
+                    [3] => 231762
+                    [4] => 324491
+                )
+
+        )
+
+)
+
+Processing file index 0: hotel-royal-heritage-outer.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774160167_0_hotel-royal-heritage-outer.jpg
+  File moved successfully.
+  DB Insert Success. ID: 79
+Processing file index 1: Royal-Heritage-Srinagar-18.webp
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774160167_1_Royal-Heritage-Srinagar-18.webp
+  File moved successfully.
+  DB Insert Success. ID: 80
+Processing file index 2: centre-square-ready-to.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774160167_2_centre-square-ready-to.jpg
+  File moved successfully.
+  DB Insert Success. ID: 81
+Processing file index 3: reception.webp
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774160167_3_reception.webp
+  File moved successfully.
+  DB Insert Success. ID: 82
+Processing file index 4: 1508569858_595x400.png
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774160167_4_1508569858_595x400.png
+  File moved successfully.
+  DB Insert Success. ID: 83
+--- New Submission 2026-03-22 07:30:29 ---
+Hall ID: 39
+FILES array: Array
+(
+    [images] => Array
+        (
+            [name] => Array
+                (
+                    [0] => banquet-halls-vivaant-retreat-conventions-entrance_15_270706-163820226556869.jpeg
+                    [1] => banquet-halls-vivaant-retreat-conventions-facade-4_15_270706-163820227946230.jpeg
+                    [2] => img-6.jpg
+                    [3] => banquet-hall-teh-click-nashik-banquet-hall23_15_352599-159920844112499.jpeg
+                    [4] => 1586357005_Screenshot_from_2020_04_08_20_11_10.avif
+                )
+
+            [full_path] => Array
+                (
+                    [0] => banquet-halls-vivaant-retreat-conventions-entrance_15_270706-163820226556869.jpeg
+                    [1] => banquet-halls-vivaant-retreat-conventions-facade-4_15_270706-163820227946230.jpeg
+                    [2] => img-6.jpg
+                    [3] => banquet-hall-teh-click-nashik-banquet-hall23_15_352599-159920844112499.jpeg
+                    [4] => 1586357005_Screenshot_from_2020_04_08_20_11_10.avif
+                )
+
+            [type] => Array
+                (
+                    [0] => image/jpeg
+                    [1] => image/jpeg
+                    [2] => image/jpeg
+                    [3] => image/jpeg
+                    [4] => image/avif
+                )
+
+            [tmp_name] => Array
+                (
+                    [0] => C:\xampp\tmp\phpDD8A.tmp
+                    [1] => C:\xampp\tmp\phpDEC3.tmp
+                    [2] => C:\xampp\tmp\phpE125.tmp
+                    [3] => C:\xampp\tmp\phpE657.tmp
+                    [4] => C:\xampp\tmp\phpE723.tmp
+                )
+
+            [error] => Array
+                (
+                    [0] => 0
+                    [1] => 0
+                    [2] => 0
+                    [3] => 0
+                    [4] => 0
+                )
+
+            [size] => Array
+                (
+                    [0] => 104975
+                    [1] => 105210
+                    [2] => 229212
+                    [3] => 39693
+                    [4] => 61853
+                )
+
+        )
+
+)
+
+Processing file index 0: banquet-halls-vivaant-retreat-conventions-entrance_15_270706-163820226556869.jpeg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774161029_0_banquet-halls-vivaant-retreat-conventions-entrance_15_270706-163820226556869.jpeg
+  File moved successfully.
+  DB Insert Success. ID: 84
+Processing file index 1: banquet-halls-vivaant-retreat-conventions-facade-4_15_270706-163820227946230.jpeg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774161029_1_banquet-halls-vivaant-retreat-conventions-facade-4_15_270706-163820227946230.jpeg
+  File moved successfully.
+  DB Insert Success. ID: 85
+Processing file index 2: img-6.jpg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774161029_2_img-6.jpg
+  File moved successfully.
+  DB Insert Success. ID: 86
+Processing file index 3: banquet-hall-teh-click-nashik-banquet-hall23_15_352599-159920844112499.jpeg
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774161029_3_banquet-hall-teh-click-nashik-banquet-hall23_15_352599-159920844112499.jpeg
+  File moved successfully.
+  DB Insert Success. ID: 87
+Processing file index 4: 1586357005_Screenshot_from_2020_04_08_20_11_10.avif
+  Target Path: C:/xampp/htdocs/SpotOnJalgaon/project-root/admin/uploads/marriage_halls/1774161029_4_1586357005_Screenshot_from_2020_04_08_20_11_10.avif
+  File moved successfully.
+  DB Insert Success. ID: 88

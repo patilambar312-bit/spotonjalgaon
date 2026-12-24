@@ -1,0 +1,146 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background:#f1f1f1
+
+}
+#cointainer{
+    display:flex;
+    background: #fff;
+    min-height: 400px;
+    width:600px; 
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+    border-radius: 15px;;
+} 
+
+.left{
+    background:#1D3557;
+    flex:1;
+    padding:35px;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+
+    border-top-right-radius: 120px;
+    border-bottom-right-radius: 120px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    color:#fff;
+    font-size:14px;
+}
+.reg-btn{
+    padding:9px;
+    border:2px solid #fff;
+    background:transparent;
+    color:#fff;
+    border-radius:20px;
+    /* width: 42%; */
+    width: 100%;
+    padding: 13px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+
+.right{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding:40px;
+}
+
+.right h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.left a,.sign-up-right a{
+    text-decoration: none;
+
+}
+input{
+    width:95%;
+    padding:10px 10px;
+    border-radius:7px;
+    margin-bottom: 14px;
+    border:1px solid rgb(152, 144, 144);
+    background:#eaedee;
+}
+.forgot{
+    /* font-weight: 600; */
+    color: #555;
+    margin-bottom: 14px;
+    text-align:center;
+    margin-right: 7px;;
+}
+#log-btn{
+    color:#fff;
+      background:#1D3557;
+      /* width: 100%; */
+     border-radius: 5px;
+    padding:10px;
+    border:none;
+}
+
+h5{
+    margin-top: 35px;
+    /* text-align:center; */
+    font-weight: 200;
+     display:flex;
+    justify-content:center;
+}
+.social-icons{
+    display:flex;
+    justify-content:center;
+    width:90%;
+    margin-top:6px;
+}
+.social-icons a{
+    padding:5px;
+    border :1px solid #272727;
+    margin:3px;
+    border-radius: 3px;
+    width: 40px;
+    height:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:#272727
+}
+
+.sign-up-right{
+    background:#1D3557;
+    flex:1;
+    padding:35px;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 120px;
+    border-bottom-left-radius: 120px;
+    color:#fff;
+    font-size:14px;
+}
+.sign-up-left{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding:30px;
+}
+.sign-up-left h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.sign-up-right a{
+    display:flex;
+    justify-content: center;
+}

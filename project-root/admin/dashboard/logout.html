@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout - Account Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: #f4f6fb;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .logout-container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 450px;
+            padding: 40px 30px;
+            text-align: center;
+            animation: fadeIn 0.5s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .user-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+        
+        .avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+        .user-details h2 {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .user-details p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .logout-message {
+            margin-bottom: 30px;
+        }
+        
+        .logout-message h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .logout-message p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        button {
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            flex: 1;
+            max-width: 160px;
+        }
+        
+        .logout-btn {
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 65, 108, 0.3);
+        }
+        
+        .logout-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 65, 108, 0.4);
+        }
+        
+        .cancel-btn {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .cancel-btn:hover {
+            background-color: #e0e0e0;
+        }
+        
+        .loading {
+            display: none;
+            margin-top: 20px;
+        }
+        
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid #fff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .success-message {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            animation: fadeIn 0.5s;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="logout-container">
+        <div class="user-info">
+            <div class="avatar">JS</div>
+            <div class="user-details">
+                <h2>John Smith</h2>
+                <p>john.smith@example.com</p>
+            </div>
+        </div>
+        
+        <div class="logout-message">
+            <h1>Logout</h1>
+            <p>Are you sure you want to log out? You'll need to sign in again to access your account.</p>
+        </div>
+        
+        <div class="button-group">
+            <button class="cancel-btn" id="cancelBtn">Cancel</button>
+            <button class="logout-btn" id="logoutBtn">Logout</button>
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Logging out...</p>
+        </div>
+        
+        <div class="success-message" id="successMessage">
+            You have been successfully logged out.
+        </div>
+        
+        <div class="footer">
+            <p>Secure Account Management</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const logoutBtn = document.getElementById('logoutBtn');
+            const cancelBtn = document.getElementById('cancelBtn');
+            const loading = document.getElementById('loading');
+            const successMessage = document.getElementById('successMessage');
+            const logoutContainer = document.querySelector('.logout-container');
+            
+            // Logout button click handler
+            logoutBtn.addEventListener('click', function() {
+                // Show loading animation
+                loading.style.display = 'block';
+                logoutBtn.disabled = true;
+                cancelBtn.disabled = true;
+                
+                // Simulate logout process
+                setTimeout(function() {
+                    loading.style.display = 'none';
+                    successMessage.style.display = 'block';
+                    
+                    // Redirect after a delay (simulate)
+                    setTimeout(function() {
+                        logoutContainer.innerHTML = `
+                            <div style="text-align: center; padding: 20px;">
+                                <h1 style="color: #4CAF50; margin-bottom: 20px;">Logged Out Successfully</h1>
+                                <p style="margin-bottom: 30px;">You have been logged out of your account.</p>
+                                <button onclick="window.location.href='login.html'" 
+                                        style="padding: 12px 30px; background: linear-gradient(to right, #6a11cb, #2575fc); 
+                                               color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer;">
+                                    Return to Login
+                                </button>
+                            </div>
+                        `;
+                    }, 1500);
+                }, 2000);
+            });
+            
+            // Cancel button click handler
+            cancelBtn.addEventListener('click', function() {
+                // In a real app, this would redirect back to the previous page
+                alert('Logout cancelled. Returning to dashboard...');
+                // window.history.back(); // Uncomment for real implementation
+            });
+        });
+    </script>
+</body>
+</html>

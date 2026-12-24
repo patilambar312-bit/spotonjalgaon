@@ -1,0 +1,38 @@
+# Environment Variables
+.env
+.env.local
+.env.backup
+
+# Dependencies
+/vendor/
+node_modules/
+package-lock.json
+composer.lock
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+/logs/
+*.log
+error_log
+
+# Uploads (Keep the directory structure but ignore content)
+/admin/uploads/*
+!/admin/uploads/.gitkeep
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database Exports/Backups
+*.sql
+*.zip
+*.tar.gz
+
+*.zip

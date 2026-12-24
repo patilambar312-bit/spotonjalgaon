@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up page</title>
+    <link rel="stylesheet" href="../assets/css/authentication.css">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <form action="signUp.php" method="post">
+        <div id="cointainer">
+            <div class="sign-up-left">
+                <h2>Create Account</h2>
+                <input type="text" placeholder="Username" name="username" required>
+                <input type="email" placeholder="Email" name="email" required>
+                <input type="password" placeholder="Password" name="password" required>
+                <input type="password" placeholder="Confirm Password" name="confirmPassword" required>
+
+                <button id="log-btn">SignUp</button>
+
+                <!--<h5>Or SignUp with social plattforms</h5>   -->
+
+                <div class="social-icons">
+                    <a href="https://google.com/"><i class="fa-brands fa-google"></i></a>
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://github.com/"><i class="fa-brands fa-github"></i></i></a>
+                    <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="sign-up-right">
+                <h1>Hello, Welcome!</h1>
+                <p style="margin:16px 6px"><u>Already have an account?</u></p>
+                <button type="button" class="reg-btn" onclick="window.location.href='signIn.html'">Login</button>
+            </div>
+        </div>
+    </form>
+
+
+</body>
+
+</html>

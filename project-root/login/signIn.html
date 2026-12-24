@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="../assets/css/authentication.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+
+<body>
+    <form id="form" action="login.php" method="POST">
+        <div id="cointainer">
+
+            <div class="left">
+                <h1>Hello, Welcome!</h1>
+                <p style="margin:16px 6px"><u>Don't have an account?</u></p>
+                <button type="button" class="reg-btn" onclick="window.location.href='register.html'">Register</button>
+            </div>
+
+            <div class="right">
+                <h2>Login</h2>
+
+                <input type="text" placeholder="Username" name="username" id="username" required>
+                <input type="password" placeholder="Password" name="password" id="password" required>
+                <h6 class="forgot">Forgot Password? </h6>
+
+                <button type="submit" id="log-btn">Login</button>
+
+                <!-- <h5>Or Login with social plattforms</h5>
+                <div class="social-icons">
+                    <a href="https://google.com/"><i class="fa-brands fa-google"></i></a>
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://github.com/"><i class="fa-brands fa-github"></i></i></a>
+                    <a href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div> -->
+            </div>
+        </div>
+    </form>
+    <script>
+        document.getElementById('form').addEventListener('submit', function (e) {
+            let username = document.getElementById('username').value.trim();
+            let password = document.getElementById('password').value.trim();
+
+
+
+            if (password.length <= 6) {
+                alert("Password should be minimum of 8 characters");
+                e.preventDefault();
+            }
+        });
+
+
+    </script>
+</body>
+
+</html>
